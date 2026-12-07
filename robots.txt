@@ -1,2 +1,3 @@
 User-agent: *
 Disallow: /redes/
+Sitemap: https://saidovermelho30dias.github.io/sai-do-vermelho/sitemap.xml

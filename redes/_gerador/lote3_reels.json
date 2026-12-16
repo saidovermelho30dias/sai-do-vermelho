@@ -1,0 +1,23 @@
+{
+"reel5_decimo_terceiro": {"scenes": [
+ {"kicker": "Cai até sexta, 18/12", "title": "Caiu o 13º. Pagar dívida ou guardar?", "accent": "pagar guardar?", "dur": 3.0},
+ {"kicker": "1º destino", "title": "Separe uma reserva pequena", "accent": "reserva", "body": "Um pouco guardado evita voltar para o cheque especial na primeira emergência.", "dur": 4.5},
+ {"kicker": "2º destino", "title": "Ataque a dívida mais cara", "accent": "mais cara", "body": "Rotativo do cartão e cheque especial primeiro. Peça desconto para pagar à vista.", "dur": 4.5},
+ {"kicker": "3º destino", "title": "Guarde as contas de janeiro", "accent": "janeiro", "body": "IPVA, IPTU e material escolar chegam rápido.", "dur": 4.0},
+ {"kicker": "Resumo", "title": "Dinheiro com destino não some.", "accent": "destino", "body": "Salve e siga o perfil para o próximo passo.", "dur": 4.0, "light": true}
+]},
+"reel6_festas_sem_divida": {"scenes": [
+ {"kicker": "3 regras", "title": "Natal sem dívida nova em janeiro", "accent": "sem dívida", "dur": 3.0},
+ {"kicker": "Regra 1", "title": "Defina um teto antes de sair", "accent": "teto", "body": "Um valor total para presentes, ceia e passeios. Acabou, acabou.", "dur": 4.5},
+ {"kicker": "Regra 2", "title": "Pague à vista sempre que der", "accent": "à vista", "body": "A parcela pequena de dezembro vira a conta grande de janeiro.", "dur": 4.5},
+ {"kicker": "Regra 3", "title": "Proponha amigo secreto", "accent": "amigo secreto", "body": "Um presente por pessoa no lugar de vários. O bolso agradece.", "dur": 4.0},
+ {"kicker": "Para lembrar", "title": "Começar janeiro no azul já é um presente.", "accent": "azul", "body": "Salve e mande para a família.", "dur": 4.0, "light": true}
+]},
+"reel7_reserva_20": {"scenes": [
+ {"kicker": "Parece contradição", "title": "Tem dívida. Vale guardar R$ 20 por mês?", "accent": "R$ 20", "dur": 3.0},
+ {"kicker": "Sim", "title": "A reserva quebra o ciclo", "accent": "ciclo", "body": "Sem nada guardado, qualquer imprevisto vira cartão ou cheque especial.", "dur": 4.5},
+ {"kicker": "Como começar", "title": "Pouco, mas todo mês", "accent": "todo mês", "body": "Deixe numa conta separada, que rende e tem resgate na hora.", "dur": 4.5},
+ {"kicker": "E as dívidas?", "title": "O resto vai para elas", "accent": "resto", "body": "Reserva mínima primeiro, ataque às dívidas sem parar.", "dur": 4.0},
+ {"kicker": "Passo a passo", "title": "Guia, planilha e desafio de 30 dias.", "accent": "30 dias.", "body": "Link na bio.", "dur": 4.0, "light": true}
+]}
+}

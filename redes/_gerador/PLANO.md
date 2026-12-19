@@ -35,4 +35,4 @@ Metas de ano novo sem dívida; Serasa e Desenrola: o que é verdade; cartão de 
 | --- | --- | --- | --- |
 | 1 | 27/11 a 03/12 | 3 carrosséis + 2 Reels | publicado |
 | 2 | 07/12 a 11/12 | 3 carrosséis + 2 Reels | publicado; alcance 2 a 7 contas por post, 3 seguidores |
-| 3 | 20/12 a 28/12 | 2 carrosséis + 3 Reels | produzido em 16/12, mas as publicações não foram agendadas (nada saiu de 12 a 19/12). Reagendado em 19/12 como tarefas únicas: 20/12 Reel festas, 21/12 Reel 13º (gancho sem data), 22/12 carrossel janeiro, 23/12 Reel reserva R$ 20, 28/12 carrossel superendividamento |
+| 3 | 19/12 a 23/12 | 2 carrosséis + 3 Reels | produzido em 16/12, mas as publicações não foram agendadas (nada saiu de 12 a 19/12). Reagendado em 19/12 como tarefas únicas: 20/12 Reel festas, 21/12 Reel 13º (gancho sem data), 22/12 carrossel janeiro, 23/12 Reel reserva R$ 20; carrossel superendividamento publicado já em 19/12 (id 18004865337032141), a pedido do dono |

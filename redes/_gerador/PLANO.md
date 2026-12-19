@@ -26,9 +26,13 @@ Você sabe quanto deve; pagamento mínimo; 3 vilões; data da liberdade; Registr
 ## Ideias para os próximos lotes
 Metas de ano novo sem dívida; Serasa e Desenrola: o que é verdade; cartão de loja e crediário; empréstimo consignado e cuidado; como montar a lista de dívidas; juros do cheque especial; renda extra simples; o que fazer quando a negociação falha; nome sujo: quanto tempo fica; reserva de emergência por etapas; por dentro da planilha (venda); depoimento de método (sem inventar pessoas).
 
+## Agendamento
+- Cada post é uma tarefa agendada única (create_trigger com run_once_at), criada pela rotina semanal "Redes – produzir e agendar o próximo lote". Sempre confira com list_triggers que as tarefas existem antes de dar o lote por agendado.
+- O dono pediu em 19/12/2026 que os posts continuem sem interrupção: a rotina produz e agenda sem esperar aprovação.
+
 ## Histórico
 | Lote | Datas | Posts | Observação |
 | --- | --- | --- | --- |
 | 1 | 27/11 a 03/12 | 3 carrosséis + 2 Reels | publicado |
 | 2 | 07/12 a 11/12 | 3 carrosséis + 2 Reels | publicado; alcance 2 a 7 contas por post, 3 seguidores |
-| 3 | 17/12 a 23/12 | 2 carrosséis + 3 Reels | produzido e agendado em 16/12; promoção de R$ 27 cancelada (sem acesso à Kiwify) |
+| 3 | 20/12 a 28/12 | 2 carrosséis + 3 Reels | produzido em 16/12, mas as publicações não foram agendadas (nada saiu de 12 a 19/12). Reagendado em 19/12 como tarefas únicas: 20/12 Reel festas, 21/12 Reel 13º (gancho sem data), 22/12 carrossel janeiro, 23/12 Reel reserva R$ 20, 28/12 carrossel superendividamento |

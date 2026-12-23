@@ -1,0 +1,29 @@
+{
+ "reel8_metas_2027": {
+  "scenes": [
+   {"kicker": "Ano novo", "title": "Sua meta de 2027 é sair das dívidas?", "accent": "2027", "dur": 3.0},
+   {"kicker": "Passo 1", "title": "Troque o desejo por um número", "accent": "número", "body": "Quanto você deve hoje e quanto quer ter pago até junho.", "dur": 4.5},
+   {"kicker": "Passo 2", "title": "Quebre em metas do mês", "accent": "mês", "body": "Uma meta pequena e possível vale mais que uma promessa enorme.", "dur": 4.5},
+   {"kicker": "Passo 3", "title": "Confira toda semana", "accent": "semana", "body": "10 minutos no domingo para ver se está no caminho.", "dur": 4.0},
+   {"kicker": "Para lembrar", "title": "Meta sem número é só desejo.", "accent": "número", "body": "Salve e comece a sua hoje.", "dur": 4.0, "light": true}
+  ]
+ },
+ "reel9_cheque_especial": {
+  "scenes": [
+   {"kicker": "Cheque especial", "title": "Até 8% de juros por mês", "accent": "8%", "dur": 3.0},
+   {"kicker": "Atenção", "title": "Limite não é salário", "accent": "não", "body": "O saldo que aparece no app inclui o limite. Esse dinheiro é emprestado e caro.", "dur": 4.5},
+   {"kicker": "Faça a conta", "title": "R$ 1.000 por 30 dias custam até R$ 80", "accent": "R$ 80", "body": "Só de juros, sem contar IOF. Valores de exemplo.", "dur": 4.5},
+   {"kicker": "O que fazer", "title": "Peça um limite menor no app", "accent": "menor", "body": "E compare o custo total de outras opções antes de trocar de dívida.", "dur": 4.0},
+   {"kicker": "Para lembrar", "title": "Saldo de verdade é o que é seu.", "accent": "seu.", "body": "Salve e siga o perfil.", "dur": 4.0, "light": true}
+  ]
+ },
+ "reel10_comecar_2027": {
+  "scenes": [
+   {"kicker": "30 dias", "title": "Comece 2027 com um plano, não com culpa", "accent": "plano,", "dur": 3.0},
+   {"kicker": "Semana 1", "title": "Coloque todas as dívidas no papel", "accent": "papel", "body": "A planilha soma tudo e mostra o que custa mais caro.", "dur": 4.5},
+   {"kicker": "Semana 2", "title": "Monte o orçamento do mês", "accent": "orçamento", "body": "Descubra quanto sobra para atacar as dívidas.", "dur": 4.5},
+   {"kicker": "Semanas 3 e 4", "title": "Negocie com roteiro", "accent": "roteiro", "body": "6 modelos de mensagem prontos para usar.", "dur": 4.0},
+   {"kicker": "Kit completo", "title": "Guia, planilha e desafio de 30 dias.", "accent": "30 dias.", "body": "Link na bio.", "dur": 4.0, "light": true}
+  ]
+ }
+}

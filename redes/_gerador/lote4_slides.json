@@ -1,0 +1,16 @@
+{"posts": {
+"post9": [
+ {"kicker": "Dúvida comum", "title": "Nome negativado: quanto tempo fica?", "accent": "quanto tempo", "body": "Dois prazos que todo mundo com dívida deveria conhecer."},
+ {"kicker": "Prazo 1", "big": "5", "title": "anos, no máximo, no cadastro", "accent": "", "body": "Pelo Código de Defesa do Consumidor (art. 43), a informação negativa não pode ficar mais de 5 anos nos cadastros de inadimplentes."},
+ {"kicker": "Prazo 2", "big": "5", "title": "dias úteis depois de pagar", "accent": "", "body": "Pela Súmula 548 do STJ, quem deve pedir a retirada do seu nome é o credor, em até 5 dias úteis depois do pagamento."},
+ {"kicker": "Cuidado", "title": "Sair do cadastro não apaga a dívida", "accent": "não apaga", "body": "O registro sai, mas a dívida pode continuar sendo cobrada e o banco pode negar crédito. Esperar não é plano."},
+ {"kicker": "O que fazer", "title": "Guarde o comprovante e confira depois", "accent": "comprovante", "body": "Pagou? Depois de 5 dias úteis, consulte seu CPF nos birôs de crédito. Se o nome continuar lá, fale com o credor e o Procon. Salve."}
+],
+"post10": [
+ {"kicker": "Antes de negociar", "title": "Monte a lista das suas dívidas em 15 minutos", "accent": "15 minutos", "body": "Sem a lista, você negocia no escuro."},
+ {"kicker": "Passo 1", "big": "1", "title": "Junte tudo num lugar só", "accent": "", "body": "Faturas, apps dos bancos, carnês e o Registrato do Banco Central. Não deixe nenhuma de fora, nem a pequena."},
+ {"kicker": "Passo 2", "big": "2", "title": "Anote 5 colunas", "accent": "", "body": "Credor, quanto deve hoje, juros ao mês, valor da parcela e se está em atraso."},
+ {"kicker": "Passo 3", "big": "3", "title": "Ordene pelos juros", "accent": "", "body": "No topo, as mais caras: rotativo do cartão e cheque especial. É ali que o dinheiro extra rende mais."},
+ {"kicker": "Pronto", "title": "Agora você sabe por onde começar.", "accent": "começar.", "body": "Com a lista em mãos, negociar fica mais fácil. Salve e faça a sua ainda esta semana."}
+]
+}}

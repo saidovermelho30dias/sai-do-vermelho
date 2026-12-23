@@ -21,13 +21,14 @@ Arquivo de trabalho da rotina semanal. Atualize ao fim de cada execução.
 - Conferir imagens e quadros antes do commit. Commit em main e push: o GitHub Pages publica em https://saidovermelho30dias.github.io/sai-do-vermelho/redes/loteN/...
 
 ## Temas já publicados (não repetir)
-Você sabe quanto deve; pagamento mínimo; 3 vilões; data da liberdade; Registrato; avalanche x bola de neve; juros por mês; orçamento em 3 colunas; o que falar ao negociar; golpe da falsa negociação; 13º salário; Lei do Superendividamento; festas sem dívida nova; reserva de R$ 20; planejar IPVA/IPTU/material escolar.
+Você sabe quanto deve; pagamento mínimo; 3 vilões; data da liberdade; Registrato; avalanche x bola de neve; juros por mês; orçamento em 3 colunas; o que falar ao negociar; golpe da falsa negociação; 13º salário; Lei do Superendividamento; festas sem dívida nova; reserva de R$ 20; planejar IPVA/IPTU/material escolar; metas de 2027 com número; nome negativado: quanto tempo fica (5 anos CDC art. 43, 5 dias úteis Súmula 548); juros do cheque especial (teto 8% a.m., Res. CMN 4.765/2019); lista de dívidas em 15 minutos; comece 2027 com um plano (venda).
 
 ## Ideias para os próximos lotes
-Metas de ano novo sem dívida; Serasa e Desenrola: o que é verdade; cartão de loja e crediário; empréstimo consignado e cuidado; como montar a lista de dívidas; juros do cheque especial; renda extra simples; o que fazer quando a negociação falha; nome sujo: quanto tempo fica; reserva de emergência por etapas; por dentro da planilha (venda); depoimento de método (sem inventar pessoas).
+Serasa e Desenrola: o que é verdade; cartão de loja e crediário; empréstimo consignado e cuidado; renda extra simples; o que fazer quando a negociação falha; reserva de emergência por etapas; por dentro da planilha (venda); depoimento de método (sem inventar pessoas).
 
 ## Agendamento
 - Cada post é uma tarefa agendada única (create_trigger com run_once_at), criada pela rotina semanal "Redes – produzir e agendar o próximo lote". Sempre confira com list_triggers que as tarefas existem antes de dar o lote por agendado.
+- ATENÇÃO (23/12/2026): numa execução agendada, create_trigger foi recusado ("precisa da aprovação do usuário, pedida só num turno que responde a uma mensagem dele"). A rotina produz e faz push, mas só consegue agendar quando o dono responde na sessão da rotina (ex.: "agende o lote 4"). Os textos prontos de cada tarefa ficam em redes/_gerador/loteN_agendamento.md.
 - O dono pediu em 19/12/2026 que os posts continuem sem interrupção: a rotina produz e agenda sem esperar aprovação.
 
 ## Histórico
@@ -36,3 +37,5 @@ Metas de ano novo sem dívida; Serasa e Desenrola: o que é verdade; cartão de 
 | 1 | 27/11 a 03/12 | 3 carrosséis + 2 Reels | publicado |
 | 2 | 07/12 a 11/12 | 3 carrosséis + 2 Reels | publicado; alcance 2 a 7 contas por post, 3 seguidores |
 | 3 | 19/12 a 23/12 | 2 carrosséis + 3 Reels | produzido em 16/12, mas as publicações não foram agendadas (nada saiu de 12 a 19/12). Reagendado em 19/12 como tarefas únicas: 20/12 Reel festas, 21/12 Reel 13º (gancho sem data), 22/12 carrossel janeiro, 23/12 Reel reserva R$ 20; carrossel superendividamento publicado já em 19/12 (id 18004865337032141), a pedido do dono |
+| 3 (alcance) | 19/12 a 23/12 | — | alcance lido em 23/12: 2 a 3 contas por post, 0 salvamentos e 0 compartilhamentos; todas as 5 publicações saíram sem erro |
+| 4 | 26/12 a 30/12 | 2 carrosséis + 3 Reels | produzido e publicado no Pages em 23/12 (commit 4d4d107); AGENDAMENTO RECUSADO pela plataforma (falta aprovação do dono). 26/12 Reel metas 2027; 27/12 carrossel nome negativado; 28/12 Reel cheque especial; 29/12 carrossel lista de dívidas; 30/12 Reel venda "Comece 2027" |
